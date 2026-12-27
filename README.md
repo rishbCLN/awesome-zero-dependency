@@ -28,6 +28,7 @@ Prefer auditable, supply-chain-light tooling? This is your list.
 
 ## Command-line & Productivity
 
+- [BloodKit](https://github.com/z99wE/BloodKit) — Zero-dependency CLI + GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI checks, and CI release validation (MIT).
 - [bat](https://github.com/sharkdp/bat) — A cat clone with syntax highlighting and Git integration.
 - [fd](https://github.com/sharkdp/fd) — A simple, fast, and user-friendly alternative to find.
 - [fzf](https://github.com/junegunn/fzf) — A general-purpose command-line fuzzy finder.
